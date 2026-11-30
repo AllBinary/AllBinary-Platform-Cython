@@ -302,4 +302,6 @@ def _AbFile_NULL_FILE() -> object:
     return AbFile.createAbFileFromRawPath(StringUtil.getInstance().EMPTY_STRING)
 
 lazy_static(AbFile, "NULL_FILE", _AbFile_NULL_FILE)
+# java.lang classes the module uses (Cython resolves module names when it compiles)
+from java.net.URI import URI
 

@@ -126,4 +126,6 @@ class AbFileInterface:
 # from java.io.IOException import IOException
 # from java.net.URI import URI
 
+# java.lang classes the module uses (Cython resolves module names when it compiles)
+from java.net.URI import URI
 

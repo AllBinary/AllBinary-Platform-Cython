@@ -70,4 +70,7 @@ def _KeySpecFactory_instance() -> object:
     return KeySpecFactory()
 
 lazy_static(KeySpecFactory, "instance", _KeySpecFactory_instance)
+# java.lang classes the module uses (Cython resolves module names when it compiles)
+from javax.crypto.spec.DESKeySpec import DESKeySpec
+from javax.crypto.spec.DESedeKeySpec import DESedeKeySpec
 

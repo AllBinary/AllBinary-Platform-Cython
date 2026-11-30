@@ -78,4 +78,6 @@ class DatabaseEncoder:
 # from org.allbinary.util.BasicArrayList import BasicArrayList
 # from org.allbinary.util.BasicArrayListD import BasicArrayListD
 
+# java.lang classes the module uses (Cython resolves module names when it compiles)
+from java.lang.Byte import Byte
 

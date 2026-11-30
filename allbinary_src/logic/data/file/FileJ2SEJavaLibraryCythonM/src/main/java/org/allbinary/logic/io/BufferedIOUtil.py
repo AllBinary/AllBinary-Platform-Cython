@@ -44,4 +44,7 @@ class BufferedIOUtil:
 # from org.allbinary.logic.io.file.AbFileNativeUtil import AbFileNativeUtil
 # from org.allbinary.logic.string.StringUtil import StringUtil
 
+# java.lang classes the module uses (Cython resolves module names when it compiles)
+from java.io.BufferedWriter import BufferedWriter
+from java.io.FileReader import FileReader
 

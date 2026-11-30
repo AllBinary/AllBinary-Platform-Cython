@@ -84,4 +84,8 @@ class AbCrypt(CryptInterface):
 # from org.bouncycastle.jce.provider.BouncyCastleProvider import BouncyCastleProvider
 from org.allbinary.logic.system.security.crypt.jcehelper.BaseSecretComposite import BaseSecretComposite
 
+# java.lang classes the module uses (Cython resolves module names when it compiles)
+from java.security.Security import Security
+from javax.crypto.Cipher import Cipher
+from javax.crypto.SecretKeyFactory import SecretKeyFactory
 

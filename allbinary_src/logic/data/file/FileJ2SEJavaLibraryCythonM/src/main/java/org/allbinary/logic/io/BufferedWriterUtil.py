@@ -119,4 +119,6 @@ def _BufferedWriterUtil_instance() -> object:
     return BufferedWriterUtil()
 
 lazy_static(BufferedWriterUtil, "instance", _BufferedWriterUtil_instance)
+# java.lang classes the module uses (Cython resolves module names when it compiles)
+from java.io.BufferedWriter import BufferedWriter
 

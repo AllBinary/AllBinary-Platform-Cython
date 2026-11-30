@@ -67,4 +67,6 @@ class SecretComposite(BaseSecretComposite):
 # from javax.crypto.SecretKey import SecretKey
 # from org.allbinary.logic.java.byteutil.ByteUtil import ByteUtil
 
+# java.lang classes the module uses (Cython resolves module names when it compiles)
+from javax.crypto.Cipher import Cipher
 

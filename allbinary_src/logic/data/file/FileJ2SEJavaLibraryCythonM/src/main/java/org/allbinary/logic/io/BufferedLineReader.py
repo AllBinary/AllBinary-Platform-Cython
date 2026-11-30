@@ -56,4 +56,6 @@ class BufferedLineReader:
 # from org.allbinary.logic.io.file.AbFile import AbFile
 # from org.allbinary.logic.io.file.AbFileNativeUtil import AbFileNativeUtil
 
+# java.lang classes the module uses (Cython resolves module names when it compiles)
+from java.io.FileReader import FileReader
 

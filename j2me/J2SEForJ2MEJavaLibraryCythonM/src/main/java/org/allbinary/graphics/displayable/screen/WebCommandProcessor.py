@@ -65,4 +65,7 @@ def _WebCommandProcessor_instance() -> object:
     return WebCommandProcessor()
 
 lazy_static(WebCommandProcessor, "instance", _WebCommandProcessor_instance)
+# java.lang classes the module uses (Cython resolves module names when it compiles)
+from java.awt.Desktop import Desktop
+from java.net.URI import URI
 

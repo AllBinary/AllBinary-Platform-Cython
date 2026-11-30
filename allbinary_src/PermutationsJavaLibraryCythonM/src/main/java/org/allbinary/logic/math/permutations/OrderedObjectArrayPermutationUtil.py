@@ -103,4 +103,6 @@ def _OrderedObjectArrayPermutationUtil_instance() -> object:
     return OrderedObjectArrayPermutationUtil()
 
 lazy_static(OrderedObjectArrayPermutationUtil, "instance", _OrderedObjectArrayPermutationUtil_instance)
+# java.lang classes the module uses (Cython resolves module names when it compiles)
+from java.util.Arrays import Arrays
 
