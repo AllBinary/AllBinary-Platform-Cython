@@ -1,0 +1,192 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>org.allbinary</groupId>
+  <artifactId>GameJ2MELibraryPOMCython</artifactId>
+  <packaging>pom</packaging>
+  <!-- AllBinary Platform Version Start -->
+  <version>1.0.0-SNAPSHOT</version>
+  <!-- AllBinary Platform Version End -->
+
+  <name>GameJ2MELibraryPOMCython</name>
+  <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+
+
+
+    <modules>
+
+        <!--
+        NoGyroSensorLibrary
+
+        -->
+        <!--<module>../../android/AndroidUtilJavaLibraryCythonM</module>-->
+
+        <module>../../../allbinary_src/security/SimpleCryptLibraryCythonM</module>
+        <!--
+        <module>../../../../working_thirdparty/security/BouncyCastleDESJavaLibraryCythonM</module>
+        <module>../../../../working_thirdparty/communication/XmlRpc/XmlRpcJavaLibraryCythonM</module>
+        -->
+        <module>../../../allbinary_src/TokenizerJavaLibraryCythonM</module>
+        <module>../../../allbinary_src/security/BasicSecurityJavaLibraryCythonM</module>
+        <!--<module>../../../replace_these_stub_projects/security/YourCryptFileJavaLibraryCythonM</module>-->
+        <module>../../../replace_these_stub_projects/security/YourSecurityJavaLibraryCythonM</module>
+        <module>../../../replace_these_stub_projects/communication/YourXmlRpcJavaLibraryCythonM</module>
+        <module>../../../replace_these_stub_projects/allbinary_src/J2MEOnlyJavaLibraryCythonM</module>
+        <module>../../../replace_these_stub_projects/allbinary_src/J2MECompatibilityJavaLibraryCythonM</module>
+        <module>../../../replace_these_stub_projects/allbinary_src/J2MEJsInteropCompatibilityJavaLibraryCythonM</module>
+
+        <module>../../DebugJavaLibraryCythonM</module>             
+        <module>../../ResourceLibraryCythonM</module>
+        <module>../../ResourceJ2MEJavaLibraryCythonM</module>
+        <!--<module>../../AndroidResourceLibraryCythonM</module>-->
+        <!--<module>../../../allbinary_src/hardware/AndroidSystemJavaLibraryCythonM</module>-->
+
+        <module>../../../game/behavior/ArtificialIntelligenceLibraryCythonM</module>
+
+        <module>../../media/graphics/PlatformNullImageJavaLibraryCythonM</module>
+        <module>../../media/graphics/ImageCacheBaseJ2MEJavaLibraryCythonM</module>
+        <module>../../media/graphics/ImageCacheJ2MEJavaLibraryCythonM</module>
+        <module>../../../graphics/opengl/OpenGLJ2MENoneJavaLibraryCythonM</module>
+        <module>../../../graphics/opengl/OpenGLNoneJavaLibraryCythonM</module>
+        <module>../../../graphics/opengl/OpenGLNoneOtherJavaLibraryCythonM</module>
+        <module>../../../graphics/opengl/OpenGLNoneOther2JavaLibraryCythonM</module>
+        <module>../../../graphics/opengl/OpenGLESBaseJ2MEJavaLibraryCythonM</module>
+
+        <module>../../media/graphics/animation/AnimationLibraryCythonM</module>
+        <module>../../media/graphics/animation/RotationAnimationJavaLibraryCythonM</module>
+
+        <module>../../games/GameInputLibraryCythonM</module>
+
+        <module>../../games/GameScoresBaseJavaLibraryCythonM</module>
+        <module>../../games/GameScoresBaseJ2MELibraryCythonM</module>
+
+        <module>../../statistics/ApplicationStatisticsHTMLLibraryCythonM</module>
+        <!--
+        <module>../../games/GameConfigurationHTMLJavaLibraryCythonM</module>
+        -->
+        <module>../../games/GameConfigurationJ2MEJavaLibraryCythonM</module>   
+        <module>../../games/GameConfigurationJavaLibraryCythonM</module>
+
+        <module>../../games/GameIntermissionLibraryCythonM</module>
+
+        <module>../../GroupLibraryCythonM</module>
+
+        <module>../../input/NoSensorJavaLibraryCythonM</module>
+
+        <module>../../input/AllBinarySensorJavaLibraryCythonM</module>
+
+        <module>../../input/platform/me/GameInputMEJavaLibraryCythonM</module>
+        <module>../../input/platform/me/GameInputMEKeyOnlyJavaLibraryCythonM</module>
+        <module>../../input/platform/me/GameInputMEMotionJavaLibraryCythonM</module>
+        <module>../../input/platform/pc/GameInputPCBaseJavaLibraryCythonM</module>
+        <module>../../input/platform/pc/GameInputPCJavaLibraryCythonM</module>
+        <module>../../input/platform/pc/GameInputPCKeyOnlyJavaLibraryCythonM</module>
+        <module>../../input/platform/pc/GameInputPCMotionJavaLibraryCythonM</module>
+        <module>../../input/platform/pc/GameInputSwtJavaLibraryCythonM</module>
+
+        <module>../../input/AllBinaryGyroSensorJavaLibraryCythonM</module>
+        <module>../../input/MotionGestureJavaLibraryCythonM</module>
+        
+        <module>../../input/MotionGestureBaseJavaLibraryCythonM</module>
+
+        <module>../../games/GameInputPersistanceLibraryCythonM</module>
+        <module>../../games/GameInputNoPersistanceLibraryCythonM</module>
+        
+        <module>../../lib/VectorThreeDimensionalLibraryCythonM</module>
+        <module>../../input/AllBinaryAccelerometerSensorJavaLibraryCythonM</module>
+        <module>../../input/NoGyroSensorJavaLibraryCythonM</module>
+        <module>../../input/JSEGyroSensorJavaLibraryCythonM</module>
+        <!--
+        <module>../../input/android/</module>
+        <module>../../input/platform/android/GameInputAndroidBaseJavaLibraryCythonM</module>
+        -->
+
+        <module>../../media/sound/BasicPlayerJavaLibraryCythonM</module>
+        <module>../../media/sound/BasicPlayerMIDP2JavaLibraryCythonM</module>
+        <module>../../media/sound/NoPlayerJavaLibraryCythonM</module>
+        <module>../../media/sound/SoundJ2MELibraryCythonM</module>
+
+        <module>../../media/motion/AllBinaryVibrationJavaLibraryCythonM</module>
+        <module>../../media/motion/NoVibrateJavaLibraryCythonM</module>
+        <!--<module>../../media/motion/VibrateAndroidJavaLibraryCythonM</module>-->
+
+        <module>../../media/graphics/NullCustomUIJavaLibraryCythonM</module>
+        <module>../../media/graphics/NullCustomUIBaseJavaLibraryCythonM</module>
+
+        <module>../../media/graphics/FormValidationJavaLibraryCythonM</module>
+        
+        <module>../../media/graphics/FormJavaLibraryCythonM</module>
+        <module>../../media/graphics/FormBaseJavaLibraryCythonM</module>
+        <!--
+        <module>../../media/graphics/FormJMEJavaLibraryCythonM</module>
+        -->
+        <module>../../../j2me/media/graphics/FormJMEJavaLibraryCythonM</module>
+
+        <module>../../media/graphics/animation/AnimationResourceJavaLibraryCythonM</module>
+        <module>../../media/graphics/animation/TransitionAnimationJavaLibraryCythonM</module>
+        <module>../../media/graphics/animation/NoTransitionAnimationJavaLibraryCythonM</module>
+        <!--
+        AndroidTransitionAnimationJavaLibraryM
+        -->
+        <module>../../media/graphics/animation/GameAnimationJavaLibraryCythonM</module>
+        <module>../../games/GameResourceJavaLibraryCythonM</module>
+        <module>../../games/GameSoundsJavaLibraryCythonM</module>
+
+        <module>../../input/TouchInputLibraryCythonP</module>
+
+        <module>../../media/MediaDataCythonM</module>
+        <module>../../media/sound/NotDeviceSpecificNoMediaMIDP1LibraryCythonM</module>
+
+        <module>../../../allbinary_src/content/ContentNoneJavaLibraryCythonM</module>
+        <!--<module>../../../allbinary_src/content/ContentAndroidJavaLibraryCythonM</module>-->
+
+        <module>../../games/GameConfigurationFormJavaLibraryCythonM</module>
+
+        <module>../../FullScreenNoneJavaLibraryCythonM</module>
+        <!--
+        <module>../../FullScreenJavaLibraryCythonM</module>
+        -->
+
+        <module>../../../physics/VelocityLibraryCythonM</module>
+
+        <module>../../games/weapon/SoundsBasicWeaponsJavaLibraryCythonM</module>
+
+        <module>../../lib/TrigJ2MELibraryCythonM</module>
+
+        <module>../../media/graphics/geography/map/LayerPlacementLibraryCythonM</module>
+        <module>../../media/graphics/layer/AllBinaryLayerJavaLibraryCythonM</module>
+
+        <module>../../ScreenCaptureNoneJavaLibraryCythonM</module>
+        
+        <module>../licensing/GameLicensingNullJavaLibraryCythonM</module>
+        
+        <module>../../business/advertisement/AllBinaryAdvertisementClientJavaLibraryCythonM</module>
+        <module>../../business/advertisement/AdvertisementClientNoneJavaLibraryCythonM</module>
+
+        <module>../GameNotificationJavaLibraryCythonM</module>
+
+        <module>../../../graphics/opengl/NoSWTJavaLibraryCythonM</module>
+        <module>../../../graphics/opengl/SWTWithoutJOGLJavaLibraryCythonM</module>
+        <module>../SWTJavaLibraryCythonM</module>
+        <module>../GameJ2MELibraryCythonM</module>
+        
+        <!--
+        <module>../GameJ2MEOptionalLibraryPOCythonM</module>
+        -->
+    
+    </modules>
+
+</project>
+

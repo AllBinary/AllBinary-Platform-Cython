@@ -1,0 +1,61 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary</groupId>
+    <artifactId>InputAutomationToolsCython</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>InputAutomationToolsCython</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+    
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+        <assemblyPluginVersion>2.2-beta-1</assemblyPluginVersion>
+    </properties>
+
+    <modules>
+        <!--
+        <module>../AllBinaryCoreJavaLibraryCythonM</module>        
+        -->
+
+        <module>../../replace_these_stub_projects/osgi/YourOSGIComponentLibraryCythonM</module>
+        <module>../../allbinary_src/AllBinaryOSGIJavaLibraryCythonM</module>
+
+        <module>../../graphics/ColorJavaLibraryCythonM</module>
+        <module>../../graphics/ImageJavaLibraryCythonM</module>
+        <module>../../graphics/ImageComparisonJavaLibraryCythonM</module>
+        <module>../../graphics/AdvancedImageJ2SEJavaLibraryCythonM</module>
+        
+        <module>../InputAutomationModuleJavaLibraryCythonM</module>
+        
+        <module>../InputAutomationActionScriptJavaLibraryCythonM</module>
+        <module>../InputAutomationGenericModuleJavaLibraryCythonM</module>
+        <module>../InputAutomationGeneric2ModuleJavaLibraryCythonM</module>
+
+        <module>../../allbinary_src/HelpJavaLibraryCythonM</module>
+        <module>../InputAutomationJavaLibraryCythonM</module>
+
+        <module>../InputAutomationJavaApplicationCythonM</module>
+        
+        <module>../../game/InputAutomationGameModulesJavaLibraryCythonM</module>
+        
+        <module>../AllBinaryCoreJavaLibraryCythonM</module>
+    </modules>
+
+</project>
+

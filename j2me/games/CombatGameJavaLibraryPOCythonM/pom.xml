@@ -1,0 +1,143 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>org.allbinary</groupId>
+  <artifactId>CombatGameJavaLibraryPOMCython</artifactId>
+  <packaging>pom</packaging>
+  <!-- AllBinary Platform Version Start -->
+  <version>1.0.0-SNAPSHOT</version>
+  <!-- AllBinary Platform Version End -->
+
+  <name>CombatGameJavaLibraryPOMCython</name>
+  <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+        <assemblyPluginVersion>2.2-beta-1</assemblyPluginVersion>
+    </properties>
+
+    <modules>
+
+        <!--
+
+        -->
+
+        <module>../../games/TickableJavaLibraryCythonM</module>
+
+        <module>../../games/CommonHeadsUpDisplayLibraryCythonM</module>
+
+        <module>../../../physics/MovementJavaLibraryCythonM</module>
+        <!--        -->
+        <module>../../games/PartsJavaLibraryCythonM</module>
+        <module>../../games/PickupGameJavaLibraryCythonM</module>
+
+        <module>../../../allbinary_src/licensing/HardCodedLicenseInitInfoJavaLibraryCythonM</module>
+        <module>../../../allbinary_src/licensing/FileLicenseInitInfoJavaLibraryCythonM</module>
+        <module>../../../allbinary_src/licensing/ClientInfoLicensingJavaLibraryCythonM</module>
+
+        <module>../../games/licensing/PartnerJ2MEJavaLibraryCythonM</module>
+        <module>../../games/licensing/PartnerHTMLJavaLibraryCythonM</module>
+        <!--<module>../../games/licensing/PartnerAndroidJavaLibraryCythonM</module>-->
+        <module>../../games/licensing/NoGameLicensingJavaLibraryCythonM</module>
+        <module>../../games/licensing/GameLicensingOnlyDemoJavaLibraryCythonM</module>
+        <module>../../games/licensing/GameLicensingOnlyNormalJavaLibraryCythonM</module>
+        <module>../../games/licensing/GameLicensingBaseJavaLibraryCythonM</module>
+
+        <!--
+        <module>../../games/GameScoresBaseLibraryCythonM</module>
+        <module>../../games/GameScoresBaseHTMLLibraryCythonM</module>
+        <module>../../games/GameScoresBaseJ2MELibraryCythonM</module>
+        -->
+        <module>../../games/GameScoresLocalJavaLibraryCythonM</module>
+        <module>../../games/GameScoresRemoteAndLocalJavaLibraryCythonM</module>
+
+        <module>../../../store/ThirdPartyStoreJavaLibraryCythonM</module>
+        <module>../../../store/NoThirdPartyStoreJavaLibraryCythonM</module>
+
+        <module>../../media/graphics/layer/CollisionLayerJavaLibraryCythonM</module>
+        <module>../../games/CollisionLibraryCythonM</module>
+
+        <module>../../games/multiplayer/AllBinaryGameClientBaseNullJavaLibraryCythonM</module>
+
+        <module>../../games/PickupLayerJavaLibraryCythonM</module>
+
+        <module>../../games/DamageGameJavaLibraryCythonM</module>
+        <module>../../games/DropJavaLibraryCythonM</module>
+        <module>../../games/WeaponLayerJavaLibraryCythonM</module>
+
+        <module>../../games/CombatGameJavaLibraryCythonM</module>
+        <module>../../games/LifeJavaLibraryCythonM</module>
+
+        <module>../../games/CommonHeadsUpDisplayCombatGameLibraryCythonM</module>
+        <module>../../games/LifeOrDeathDataJavaLibraryCythonM</module>
+
+        <module>../../games/BasicWeaponPartsJavaLibraryCythonM</module>
+        <module>../../games/weapon/WeaponPropertiesJavaLibraryCythonM</module>
+
+        <module>../../games/weapon/WeaponMineJavaLibraryCythonM</module>
+
+        <!--
+        <module>../../media/graphics/effects/fireworks/FireworksJavaLibraryCythonM</module>
+        -->
+
+        <module>../../media/graphics/geography/map/TerrainEventJavaLibraryCythonM</module>
+
+<!--
+        <module>../../media/graphics/geography/map/BasicPlatformGeographicMapJavaLibraryCythonM</module>
+        -->
+
+        <!--
+        <module>../../media/graphics/geography/map/RaceTrackP</module>
+        -->
+
+        <!--
+        XmlRpcJavaLibrary
+        RemoteXmlRpcJavaLibrary
+
+        Since POMs are built before the other libs is it best to handle this differently
+        ../../
+        <module>../../../../work/j2me/games/strategy/rts/RTSGameJavaLibraryP</module>
+        -->
+
+        <module>../../media/graphics/OtherGraphicsMediaLibraryCythonP</module>
+
+        <module>../../input/NoTouchButtonResourceAnimationJavaLibraryCythonM</module>
+        <module>../../input/TouchButtonResourceAnimationJavaLibraryCythonM</module>
+        <module>../../input/TouchButtonResourceOpenGLESAnimationJavaLibraryCythonM</module>
+
+        <module>../../input/TrackingEventJavaLibraryCythonM</module>
+        <module>../../../game/behavior/BehaviorLibraryCythonP</module>
+
+        <module>../../media/sound/OtherSoundMediaLibraryCythonP</module>
+
+        <module>../../../allbinary_src/licensing/ApplicationConfigurationJavaLibraryCythonM</module>
+        <module>../../../allbinary_src/licensing/ApplicationConfigurationNoFSJavaLibraryCythonM</module>
+        <!--<module>../../input/AllBinaryMagneticFieldSensorJavaLibraryCythonM</module>-->
+        <module>../../android/VirtualKeyboardJavaLibraryCythonM</module>
+
+    </modules>
+
+    <dependencies>
+        <dependency>
+            <groupId>junit</groupId>
+            <artifactId>junit</artifactId>
+            <version>3.8.1</version>
+            <scope>test</scope>
+        </dependency>
+
+
+</dependencies>
+</project>
+

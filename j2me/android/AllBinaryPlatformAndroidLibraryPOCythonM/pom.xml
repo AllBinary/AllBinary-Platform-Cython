@@ -1,0 +1,53 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary</groupId>
+    <artifactId>AllBinaryPlatformAndroidLibraryPOMCython</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>AllBinaryPlatformAndroidLibraryPOMCython</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+
+
+
+    <modules>
+
+        <module>../../../j2me/AndroidBaseJavaLibraryCythonM</module>
+        <module>../../../j2me/input/platform/android/GameInputAndroidBaseJavaLibraryCythonM</module>
+        <module>../../../j2me/android/AndroidThroughAPI4JavaLibraryCythonM</module>
+        <module>../../../j2me/android/AndroidAPI5AndUpJavaLibraryCythonM</module>
+        <module>../../../j2me/android/AndroidAPI16UpTo19JavaLibraryCythonM</module>        
+        <module>../../../j2me/android/AndroidAPI19UpTo29JavaLibraryCythonM</module>
+        
+        <module>../../../j2me/input/android/MotionInputAndroidJavaLibraryCythonM</module>
+        <module>../../../j2me/input/android/MotionInputAPI5AndUpAndroidJavaLibraryCythonM</module>
+        <module>../../../j2me/input/android/MotionInputThroughAPI4AndroidJavaLibraryCythonM</module>
+        
+<!--        <module>../j2me/input/android/MotionInputAndroidxAPI21OnUpDynamicJavaLibraryCythonM</module>-->
+        <module>../../../j2me/input/android/MotionInputAndroidDynamicJavaLibraryCythonM</module>
+
+        <module>../../../j2me/android/AndroidAPI3AndUpJavaLibraryCythonM</module>
+        <module>../../../j2me/FullScreenAndroidJavaLibraryCythonM</module>
+        
+                
+        <module>../../../j2me/AndroidToJ2MELibraryCythonM</module>
+                
+    </modules>
+
+</project>
+

@@ -1,0 +1,88 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary</groupId>
+    <artifactId>AllBinaryBaseLibraryPOMCython</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>AllBinaryBaseLibraryPOMCython</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+    
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+        <assemblyPluginVersion>2.2-beta-1</assemblyPluginVersion>
+    </properties>
+
+    <modules>
+        <module>../CommonJavaLibraryCythonM</module>
+        <module>../TempBaseJavaLibraryCythonM</module>
+        
+        <module>../../allbinary_src/LogCythonM</module>
+        <module>../../allbinary_src/allbinary_src_designpatterns_srcCythonM</module>
+        <module>../../allbinary_src/data/BaseDataJavaLibraryCythonM</module>
+        <module>../../allbinary_src/cache/BaseCacheJavaLibraryCythonM</module>
+        <module>../../allbinary_src/logic/BasePreloaderJavaLibraryCythonM</module>
+        <module>../../allbinary_src/logic/BasePreloaderJ2MEJavaLibraryCythonM</module>
+
+        <module>../ExceptionHTMLJavaLibraryCythonM</module>
+        <module>../J2MEExceptionLibraryCythonM</module>
+        <module>../../allbinary_src/J2SEExceptionLibraryCythonM</module>
+        <module>../J2MEUtilJavaLibraryCythonM</module>
+        <module>../J2MEColorJavaLibraryCythonM</module>
+        <module>../EventJ2MELibraryCythonM</module>
+
+        <module>../../allbinary_src/LogNoPlatformJavaLibraryCythonM</module>
+        <module>../../allbinary_src/LogJ2MEJavaLibraryCythonM</module>
+        <module>../../allbinary_src/LogJ2SEJavaLibraryCythonM</module>
+<!--        <module>../../allbinary_src/LogAndroidJavaLibraryCythonM</module>-->
+        <module>../logging/LoggingNoneCythonM</module>
+        <module>../logging/LoggingJ2MEAllCythonM</module>
+        <module>../logging/LoggingJ2MEExceptionCythonM</module>
+<!--        <module>../logging/LoggingAndroidAllCythonM</module>-->
+        <!--
+        //While it is a possible dependency option it really does not fit here
+        //as such it is actually build in the final POM builds instead
+        <module>../logging/LoggingRemoteExceptionCythonM</module>  
+        -->
+        
+        <module>../J2MEWindowingJavaLibraryCythonM</module>
+        
+        <module>../lib/BaseMathLibraryCythonM</module>
+        <module>../lib/BasicMathLibraryCythonM</module>
+        
+        <module>../../allbinary_src/ThreadLibraryCythonM</module>
+        <module>../../allbinary_src/ThreadHTMLLibraryCythonM</module>
+        <module>../../replace_these_stub_projects/allbinary_src/NoneOnlyJavaLibraryCythonM</module>
+        <module>../../allbinary_src/ThreadJ2MELibraryCythonM</module>
+        <module>../time/TimeJavaLibraryCythonM</module>
+
+        <module>../statistics/ApplicationStatisticsJ2SELibraryCythonM</module>
+        <module>../statistics/ApplicationStatisticsJ2MELibraryCythonM</module>
+        <module>../statistics/ApplicationStatisticsJavaLibraryCythonM</module>
+
+        <module>../../allbinary_src/logging/BasicLogConfigTypeJavaLibraryCythonM</module>
+        <module>../../allbinary_src/logging/LogConfigTypeGameClientJavaLibraryCythonM</module>
+
+        <module>../../allbinary_src/hardware/HardwareLibraryPOCythonM</module>
+
+        <module>../lib/TrigBaseLibraryCythonM</module>
+
+    </modules>
+
+</project>
+
